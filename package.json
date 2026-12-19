@@ -1,0 +1,19 @@
+{
+  "name": "shadow-bot",
+  "version": "1.0.0",
+  "description": "Shadow Bot for Shadow Community - Shadow Tokens economy, Shadow Chest rewards, global luck system and server events.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "deploy:guild": "node deploy-commands.js --guild"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
